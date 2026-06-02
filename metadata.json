@@ -1,0 +1,6 @@
+{
+  "name": "Study Session Scheduler",
+  "description": "Coordinate group study sessions by syncing timetables, detecting overlapping free slots, and recommending optimal campus study locations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
