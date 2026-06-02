@@ -462,17 +462,23 @@ Forgot Password:
 
 | Page | Preview |
 |------|---------|
-| Landing Page | <img width="1221" height="847" alt="01" src="https://github.com/user-attachments/assets/efa869be-2a5a-43be-9b72-58e51759a0ff" />
+| Landing Page | <img width="692" height="847" alt="01" src="https://github.com/user-attachments/assets/141e6d01-ffb7-489d-a861-d0014bb43910" />
+
+
+>
  |
-| Login Page | <img width="1696" height="805" alt="02" src="https://github.com/user-attachments/assets/18f2abe3-a911-4b4b-a771-18c04de3f4c6" />
+| Login Page | <img width="736" height="805" alt="02" src="https://github.com/user-attachments/assets/548877a0-f317-4172-9953-14f8d5028d80" />
+
  |
-| Dashboard | <img width="1919" height="812" alt="03" src="https://github.com/user-attachments/assets/f0371466-842f-455f-8764-e2c618a5d25a" />
+| Dashboard | <img width="1919" height="812" alt="03" src="https://github.com/user-attachments/assets/709a4d0b-e762-4b3d-89b8-22a236b5cdac" />
  |
-| Timetable Grid | <img width="1919" height="855" alt="06" src="https://github.com/user-attachments/assets/bf39e401-2166-42f9-a68a-591b5e6d8c7a" />
+| Timetable Grid | <img width="1919" height="855" alt="06" src="https://github.com/user-attachments/assets/6137fd04-8867-45c9-a7bf-22429c4e3253" />
+
  |
-| Study Suggestions | <img width="1919" height="853" alt="04" src="https://github.com/user-attachments/assets/b1f65327-c828-433b-8c65-e96cc43fa8c2" />
- |
-| Campus Locations | <img width="1919" height="841" alt="08" src="https://github.com/user-attachments/assets/732074a3-4542-4bf6-a178-4402360201b8" />
+| Study Suggestions | <img width="1919" height="850" alt="07" src="https://github.com/user-attachments/assets/a2f1f6b1-6d02-4469-9af3-d9ad64d9ac73" />
+
+| Campus Locations | <img width="1919" height="841" alt="08" src="https://github.com/user-attachments/assets/0ee75790-822f-4e05-a3ba-e3626ac509ca" />
+
  |
 
 ---
